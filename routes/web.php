@@ -14,4 +14,7 @@ use Illuminate\Support\Facades\Route;
 });
 
 
+Route::get('/module2a/price_engine_refactored.php', function () {
+     require base_path('module2a/price_engine_refactored.php');
+});
 
